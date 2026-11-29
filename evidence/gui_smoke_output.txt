@@ -1,0 +1,1 @@
+GUI smoke check passed: client, service, reservation and handled error.

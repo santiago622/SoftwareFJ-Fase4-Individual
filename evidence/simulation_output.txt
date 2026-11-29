@@ -1,0 +1,34 @@
+[PASS] 1. Register valid client: C001 - Ana Torres (ana@example.com)
+[PASS] 2. Register second valid client: C002 - Luis Gomez (luis@example.com)
+[PASS - EXPECTED ERROR] 3. Reject invalid email: ValidationError: Enter a valid email address.
+[PASS - EXPECTED ERROR] 4. Reject invalid phone: ValidationError: Phone number must contain between 7 and 15 digits.
+[PASS - EXPECTED ERROR] 5. Reject phone number containing letters: ValidationError: Phone number contains unsupported characters.
+[PASS - EXPECTED ERROR] 6. Reject duplicate client ID: DuplicateClientError: Client ID 'C001' already exists.
+[PASS] 7. Register room service: Meeting Room | $50,000.00 per unit | Available
+[PASS] 8. Register equipment service: Projector Rental | $80,000.00 per unit | Available
+[PASS] 9. Register consulting service: IT Consulting | $120,000.00 per unit | Available
+[PASS - EXPECTED ERROR] 10. Reject invalid service price: ValidationError: Service unit price must be a finite number greater than zero.
+[PASS - EXPECTED ERROR] 11. Reject non-finite service price: ValidationError: Service unit price must be a finite number greater than zero.
+[PASS] 12. Register unavailable service: Closed Room | $45,000.00 per unit | Unavailable
+[PASS - EXPECTED ERROR] 13. Reject reservation for unavailable service: ServiceUnavailableError: Service 'Closed Room' is currently unavailable.
+[PASS] 14. Create valid room reservation: R002 | Ana Torres | Meeting Room | 2 units | $119,000.00 | Pending
+[PASS] 15. Confirm reservation: Confirmed
+[PASS] 16. Process confirmed reservation: Completed
+[PASS - EXPECTED ERROR] 17. Reject missing client: ClientNotFoundError: Client 'C999' was not found.
+[PASS - EXPECTED ERROR] 18. Reject missing service: ServiceNotFoundError: Service 'S999' was not found.
+[PASS - EXPECTED ERROR] 19. Reject negative duration: ValidationError: Duration must be greater than 0 and no more than 24 hours.
+[PASS - EXPECTED ERROR] 20. Reject NaN duration: ValidationError: Duration must be a finite numeric value.
+[PASS - EXPECTED ERROR] 21. Reject discount above allowed range: ValidationError: Discount must be a finite value between 0 and 1.
+[PASS] 22. Create pending reservation for state validation: R008 | Luis Gomez | Projector Rental | 1 units | $113,050.00 | Pending
+[PASS - EXPECTED ERROR] 23. Reject processing before confirmation: InvalidReservationStateError: A reservation must be confirmed before processing.
+[PASS] 24. Cancel pending reservation: Cancelled
+[PASS - EXPECTED ERROR] 25. Reject cancellation after cancellation: InvalidReservationStateError: Only pending or confirmed reservations can be cancelled.
+[PASS] 26. Cost variant with duration only: $59,500.00
+[PASS] 27. Cost variant with discount: $53,550.00
+[PASS] 28. Cost variant with discount and tax: $47,250.00
+[PASS - EXPECTED ERROR] 29. Chain invalid duration conversion: ValidationError: Duration must be a finite positive number.
+[PASS - EXPECTED ERROR] 30. Reject non-finite discount: ValidationError: Discount must be a number between 0 and 1.
+[PASS] 31. Verify program remains responsive after errors: Clients=2, Services=4, Reservations=2
+
+Simulation result: 31/31 scenarios behaved as expected.
+Review logs/software_fj.log for successful events and handled errors.
