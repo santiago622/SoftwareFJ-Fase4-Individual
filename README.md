@@ -113,7 +113,7 @@ El proyecto se presenta de forma individual, de acuerdo con las condiciones de e
 
 ## Declaración de uso de inteligencia artificial
 
-Se utilizó ChatGPT como herramienta de apoyo para organizar la estructura inicial del proyecto, revisar partes del código, proponer casos de prueba y preparar una primera versión de la documentación. El estudiante debe verificar, ejecutar, revisar y comprender el contenido entregado, y es responsable de su presentación y sustentación.
+Se utilizó ChatGPT como herramienta de apoyo para organizar la estructura inicial del proyecto, revisar partes del código, proponer casos de prueba y preparar una primera versión de la documentación. yo debo verificar, ejecutar, revisar y comprender el contenido entregado, y es responsable de su presentación y sustentación.
 
 ## Referencias
 
